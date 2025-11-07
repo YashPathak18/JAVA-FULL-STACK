@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/CORE JAVA PROJECT/CORE JAVA PROJECT.iml" filepath="$PROJECT_DIR$/CORE JAVA PROJECT/CORE JAVA PROJECT.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JAVA BASICS/JAVA BASICS.iml" filepath="$PROJECT_DIR$/JAVA BASICS/JAVA BASICS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JAVA FULL STACK.iml" filepath="$PROJECT_DIR$/JAVA FULL STACK.iml" />
+    </modules>
+  </component>
+</project>
